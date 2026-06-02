@@ -1,0 +1,35 @@
+# 파이썬 연습
+
+#변수를 초기화
+
+#X=100
+#Y=200
+StrA="문자열을 저장"
+
+#함수호출
+print(dir())
+print(len(StrA))
+
+#함수를 하나 정의
+def times(a,b):
+    return a * b
+
+#함수를 호출
+result = times(3,4)
+print(result)
+
+
+#Person클래스를 정의하는데 id, name 변수가 있고,
+#이 값을 출력하는 print_info() 함수를 정의한다.
+class Person:
+    def __init__(self, id, name):
+        self.id = id=1
+        self.name = name
+
+    def print_info(self):
+        print(f'ID: {self.id}, Name: {self.name}')
+
+#인스턴스를 생성
+person1 = Person(1, "SIMTOS")
+#인스턴스의 함수를 호출
+person1.print_info()
